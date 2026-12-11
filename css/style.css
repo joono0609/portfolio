@@ -108,6 +108,7 @@ section {
   border: 1px solid var(--color-sub);
   border-radius: 20px;
   font-size: 14px;
+  color:var(--color-sub);
 }
 /* 모바일: 메뉴는 숨기고 햄버거 버튼을 보여 준다 */
 .nav-menu {
@@ -251,8 +252,7 @@ flex-direction: column;
 gap: var(--space-m);
 max-width: 600px;
 }
-.form-group { display: flex; flex-direction: column; ga
-p: 4px; }
+.form-group { display: flex; flex-direction: column; gap: 4px; }
 .contact-form .btn { align-self: flex-start; }
 input,
 textarea {
@@ -266,8 +266,7 @@ border-radius: 8px;
 textarea { min-height: 150px; resize: vertical; }
 .form-group.invalid input,
 .form-group.invalid textarea { border-color: #e53935; }
-.error-message { min-height: 20px; font-size: 14px; colo
-r: #e53935; }
+.error-message { min-height: 20px; font-size: 14px; color: #e53935; }
 .success-message { font-weight: 700; color: #2e9d4f; }
 
 /* ========== 8. Footer & 맨 위로 버튼 ========== */
